@@ -78,16 +78,16 @@ Volatility is also predictable (R^2 0.17 vs 0.09 for the naive baseline). Detail
 ### 6c. Relative-ranking model and volatility forecast (in the app and API)
 `python relative_model.py` refits the experiment-C model ("beats the median stock tomorrow", LightGBM, held-out AUC 0.530, CI 0.521-0.539, rank-IC 0.051) and the 5-day volatility model on all labelled history. It scores the latest date that at least 70% of the universe has traded (cross-sectional features need the same date for every stock); stocks with an older last bar are listed as not scored. Shown in the dashboard tab **Relative Rank** and the API endpoints `/relative` and `/relative/{ticker}`. It is a ranking, not a price forecast, and long-only backtests of this signal were net negative after costs.
 
-## 7. Backtest (test period 2025-07-07 to 2026-11-20, 47 stocks, long-only, 15 bps/side costs+slippage)
+## 7. Backtest (test period 2025-07-21 to 2026-12-09, 47 stocks, long-only, 15 bps/side costs+slippage)
 | Strategy | Total return | Annualised | Sharpe | Max drawdown | Win rate | Trades | Avg exposure |
 |---|---|---|---|---|---|---|---|
-| Buy & hold (equal weight) | 7.3% | 5.4% | -0.04 | -12.1% | 68% | 47 | 100% |
-| Model signal, validated threshold 0.50 | -4.1% | -3.1% | -1.08 | -10.2% | 54% | 1668 | 50% |
-| Model signal, BUY at P(up) >= 0.55 | -0.2% | -0.1% | -6.27 | -1.1% | 51% | 94 | 1% |
-| Technical rule (price > SMA50 and MACD hist > 0) | 1.4% | 1.0% | -1.26 | -3.6% | 29% | 625 | 32% |
+| Buy & hold (equal weight) | 8.8% | 6.4% | 0.04 | -12.1% | 64% | 47 | 100% |
+| Model signal, validated threshold 0.50 | -3.2% | -2.3% | -0.99 | -10.2% | 54% | 1703 | 51% |
+| Model signal, BUY at P(up) >= 0.55 | -0.3% | -0.2% | -6.31 | -1.1% | 51% | 100 | 1% |
+| Technical rule (price > SMA50 and MACD hist > 0) | 1.6% | 1.2% | -1.12 | -3.6% | 30% | 616 | 33% |
 
-The 0.50-threshold model strategy earned +6.6% before costs but paid 10.6% in costs. A null model (same signal shifted randomly in
-time, same exposure and turnover) averages -5.7% (5th-95th percentile -9.2% to -2.8%), so the model's -4.1% is not distinguishable from
+The 0.50-threshold model strategy earned +7.9% before costs but paid 10.8% in costs. A null model (same signal shifted randomly in
+time, same exposure and turnover) averages -4.7% (5th-95th percentile -7.6% to -1.9%), so the model's -3.2% is not distinguishable from
 luck. F1 and AUC are classification metrics, not profitability.
 
 ## 8. Limitations

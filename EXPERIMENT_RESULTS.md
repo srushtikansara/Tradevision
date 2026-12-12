@@ -78,20 +78,20 @@ Reading it honestly:
 * Deep learning did not demonstrate a clear advantage over gradient boosting or logistic regression on this problem.
 
 # Backtest (`python backtest.py`)
-Out-of-sample test period 2025-07-07 to 2026-11-20, 47 stocks, long-only, 1/N capital slot per stock, market-on-close execution with
+Out-of-sample test period 2025-07-21 to 2026-12-09 (data refreshed 2026-12-12; GRU not retrained), 47 stocks, long-only, 1/N capital slot per stock, market-on-close execution with
 10 bps costs + 5 bps slippage per side. Buy threshold chosen on validation (net Sharpe) among thresholds >= 0.50 (best: 0.50, with a
-negative validation Sharpe of -0.17, i.e. no threshold made money net of costs on validation either).
+negative validation Sharpe of -0.20, i.e. no threshold made money net of costs on validation either).
 
 | Strategy | Total return | Annualised | Sharpe | Max DD | Win rate | Trades |
 |---|---|---|---|---|---|---|
-| Buy & hold | 7.3% | 5.4% | -0.04 | -12.1% | 68% | 47 |
-| Model, threshold 0.50 | -4.1% | -3.1% | -1.08 | -10.2% | 54% | 1668 |
-| Model, BUY at P(up) >= 0.55 | -0.2% | -0.1% | -6.27 | -1.1% | 51% | 94 |
-| Technical rule | 1.4% | 1.0% | -1.26 | -3.6% | 29% | 625 |
+| Buy & hold | 8.8% | 6.4% | 0.04 | -12.1% | 64% | 47 |
+| Model, threshold 0.50 | -3.2% | -2.3% | -0.99 | -10.2% | 54% | 1703 |
+| Model, BUY at P(up) >= 0.55 | -0.3% | -0.2% | -6.31 | -1.1% | 51% | 100 |
+| Technical rule | 1.6% | 1.2% | -1.12 | -3.6% | 30% | 616 |
 
-The 0.50 strategy earned +6.6% gross but paid 10.6% in costs. Null model (real signal circularly shifted in time: same exposure and
-turnover): mean -5.7%, 90% of runs between -9.2% and -2.8%. The model's -4.1% sits inside that range, so no timing skill is demonstrated.
-Caveats: survivorship bias, one regime, generic cost assumptions, Sharpe ratios computed over a short 341-day window.
+The 0.50 strategy earned +7.9% gross but paid 10.8% in costs. Null model (real signal circularly shifted in time: same exposure and
+turnover): mean -4.7%, 90% of runs between -7.6% and -1.9%. The model's -3.2% sits inside that range, so no timing skill is demonstrated.
+Caveats: survivorship bias, one regime, generic cost assumptions, Sharpe ratios computed over a short 343-day window.
 
 ---
 
