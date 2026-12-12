@@ -1,0 +1,383 @@
+{
+  "generated_at": "2026-11-24T14:31:57.866850+00:00",
+  "model": "ProsusAI/finbert",
+  "stocks": [
+    {
+      "ticker": "HDFCBANK",
+      "n_headlines": 10,
+      "sentiment_score": 0.0369,
+      "positive": 3,
+      "negative": 3,
+      "neutral": 4,
+      "latest_headlines": [
+        {
+          "title": "SBI, HDFC, and ICICI retain systemically important bank status",
+          "label": "neutral",
+          "score": 0.415,
+          "published": "2026-11-24T11:53:04+00:00"
+        },
+        {
+          "title": "A $3.5 Billion Fund Dumps These 3 Stocks",
+          "label": "negative",
+          "score": -0.784,
+          "published": "2026-11-23T17:08:01+00:00"
+        },
+        {
+          "title": "Why HDFC Bank (HDB) is Standing Strong Amid Market Turmoil",
+          "label": "positive",
+          "score": 0.928,
+          "published": "2026-11-23T04:19:24+00:00"
+        },
+        {
+          "title": "An $8.3 Billion Fund Just Bought These 3 Stocks",
+          "label": "neutral",
+          "score": 0.03,
+          "published": "2026-11-22T17:50:34+00:00"
+        },
+        {
+          "title": "HDFC Bank (HDB) Finds Its Spark Amid Wall Street Selloff",
+          "label": "positive",
+          "score": 0.897,
+          "published": "2026-11-21T07:01:35+00:00"
+        }
+      ]
+    },
+    {
+      "ticker": "ICICIBANK",
+      "n_headlines": 10,
+      "sentiment_score": 0.2309,
+      "positive": 5,
+      "negative": 2,
+      "neutral": 3,
+      "latest_headlines": [
+        {
+          "title": "SBI, HDFC, and ICICI retain systemically important bank status",
+          "label": "neutral",
+          "score": 0.415,
+          "published": "2026-11-24T11:53:04+00:00"
+        },
+        {
+          "title": "ICICI Bank Hits a 52-Week High: Can Growth Drivers Sustain the Rally?",
+          "label": "positive",
+          "score": 0.748,
+          "published": "2026-11-18T16:45:00+00:00"
+        },
+        {
+          "title": "Asian Equities Traded in the US as American Depositary Receipts Fall Sharply in Tuesday Trading",
+          "label": "negative",
+          "score": -0.953,
+          "published": "2026-11-17T15:39:31+00:00"
+        },
+        {
+          "title": "Jindal Power secures $470m funding for Botswana power project",
+          "label": "positive",
+          "score": 0.886,
+          "published": "2026-11-13T13:10:28+00:00"
+        },
+        {
+          "title": "Here's Where Investors Turned To As They Fled AI Stocks",
+          "label": "neutral",
+          "score": -0.038,
+          "published": "2026-11-10T20:19:37+00:00"
+        }
+      ]
+    },
+    {
+      "ticker": "AXISBANK",
+      "n_headlines": 10,
+      "sentiment_score": 0.289,
+      "positive": 2,
+      "negative": 0,
+      "neutral": 8,
+      "latest_headlines": [
+        {
+          "title": "Jindal Power secures $470m funding for Botswana power project",
+          "label": "positive",
+          "score": 0.886,
+          "published": "2026-11-13T13:10:28+00:00"
+        },
+        {
+          "title": "Here's Where Investors Turned To As They Fled AI Stocks",
+          "label": "neutral",
+          "score": -0.038,
+          "published": "2026-11-10T20:19:37+00:00"
+        },
+        {
+          "title": "Indian bank stocks rise as RBI rate-hike bets build, Nifty Private Bank up 1%",
+          "label": "positive",
+          "score": 0.8,
+          "published": "2026-10-06T06:23:55+00:00"
+        },
+        {
+          "title": "Apple Pay launches in India with Axis Bank partnership",
+          "label": "neutral",
+          "score": 0.218,
+          "published": "2026-09-30T12:55:26+00:00"
+        },
+        {
+          "title": "Apple Launches Mobile Payment Services in India",
+          "label": "neutral",
+          "score": 0.181,
+          "published": "2026-09-30T07:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "ticker": "SBIN",
+      "n_headlines": 10,
+      "sentiment_score": -0.226,
+      "positive": 1,
+      "negative": 4,
+      "neutral": 5,
+      "latest_headlines": [
+        {
+          "title": "SBI, HDFC, and ICICI retain systemically important bank status",
+          "label": "neutral",
+          "score": 0.415,
+          "published": "2026-11-24T11:53:04+00:00"
+        },
+        {
+          "title": "Americans fear the worst after Pentagon doomsday prepping, \u2018Black October\u2019 cyberattacks, stock crash, spy scandal, Microsoft outage, and airport chaos",
+          "label": "negative",
+          "score": -0.891,
+          "published": "2026-11-15T23:21:09+00:00"
+        },
+        {
+          "title": "SBI Shinsei Bank (TSE:8303) Stock May Be 25% Undervalued On Excess Returns",
+          "label": "negative",
+          "score": -0.9,
+          "published": "2026-11-12T09:16:54+00:00"
+        },
+        {
+          "title": "Mufin Green Finance Ltd (BOM:542774) (Q2 2027) Earnings Call Highlights: AUM Jumps 71% as ...",
+          "label": "positive",
+          "score": 0.901,
+          "published": "2026-11-12T03:07:45+00:00"
+        },
+        {
+          "title": "Why SBI Cards Fell Even As Profit Rose",
+          "label": "negative",
+          "score": -0.935,
+          "published": "2026-11-10T04:27:44+00:00"
+        }
+      ]
+    },
+    {
+      "ticker": "KOTAKBANK",
+      "n_headlines": 10,
+      "sentiment_score": 0.2648,
+      "positive": 4,
+      "negative": 2,
+      "neutral": 4,
+      "latest_headlines": [
+        {
+          "title": "Is Deutsche Bank (XTRA:DBK) Reasonable Or Stretched After A 239% Run?",
+          "label": "positive",
+          "score": 0.616,
+          "published": "2026-11-05T06:20:32+00:00"
+        },
+        {
+          "title": "CCI approves Kotak\u2019s purchase of Deutsche Bank\u2019s India retail operations",
+          "label": "neutral",
+          "score": 0.343,
+          "published": "2026-11-04T11:46:39+00:00"
+        },
+        {
+          "title": "Indian bank stocks rise as RBI rate-hike bets build, Nifty Private Bank up 1%",
+          "label": "positive",
+          "score": 0.8,
+          "published": "2026-10-06T06:23:55+00:00"
+        },
+        {
+          "title": "ICICI Prudential AMC gets clearance to buy up to 9.95% of four\u00a0lenders",
+          "label": "positive",
+          "score": 0.758,
+          "published": "2026-09-11T11:57:15+00:00"
+        },
+        {
+          "title": "Four Indian private lenders eye dollar debt before RBI swap window deadline, bankers say",
+          "label": "negative",
+          "score": -0.705,
+          "published": "2026-08-18T13:11:34+00:00"
+        }
+      ]
+    },
+    {
+      "ticker": "INDUSINDBK",
+      "n_headlines": 4,
+      "sentiment_score": 0.1965,
+      "positive": 2,
+      "negative": 2,
+      "neutral": 0,
+      "latest_headlines": [
+        {
+          "title": "Indian bank stocks show widest exchange price gap in decades",
+          "label": "negative",
+          "score": -0.856,
+          "published": "2026-08-29T02:31:53+00:00"
+        },
+        {
+          "title": "IndusInd Bank Ltd (BOM:532187) Q1 2027 Earnings Call Highlights: Strong Profit Growth Amid ...",
+          "label": "positive",
+          "score": 0.938,
+          "published": "2026-07-22T19:01:40+00:00"
+        },
+        {
+          "title": "India's IndusInd Bank profit jumps on lower provisions, tax refund",
+          "label": "negative",
+          "score": -0.233,
+          "published": "2026-07-22T15:24:55+00:00"
+        },
+        {
+          "title": "IndusInd Bank Ltd (BOM:532187) Full Year 2026 Earnings Call Highlights: Strong Profit Growth ...",
+          "label": "positive",
+          "score": 0.936,
+          "published": "2026-04-25T07:02:32+00:00"
+        }
+      ]
+    },
+    {
+      "ticker": "BAJFINANCE",
+      "n_headlines": 8,
+      "sentiment_score": 0.7986,
+      "positive": 7,
+      "negative": 0,
+      "neutral": 1,
+      "latest_headlines": [
+        {
+          "title": "India\u2019s Humyn Labs raises $47M to feed US robotics companies the data they need",
+          "label": "positive",
+          "score": 0.84,
+          "published": "2026-11-18T11:30:00+00:00"
+        },
+        {
+          "title": "Market Chatter: BlackRock, Goldman Sachs, Nomura Buy Into Bajaj Finance Share Offering",
+          "label": "neutral",
+          "score": 0.086,
+          "published": "2026-11-17T09:04:24+00:00"
+        },
+        {
+          "title": "Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights: Strong Growth Amid Insurance ...",
+          "label": "positive",
+          "score": 0.939,
+          "published": "2026-07-31T19:01:39+00:00"
+        },
+        {
+          "title": "India's Bajaj Finance hits record high on strong loan growth, asset quality",
+          "label": "positive",
+          "score": 0.93,
+          "published": "2026-07-31T10:15:48+00:00"
+        },
+        {
+          "title": "Bajaj Finance Ltd (BOM:500034) (Q1 2027) Earnings Call Highlights: Record Customer Additions ...",
+          "label": "positive",
+          "score": 0.922,
+          "published": "2026-07-30T21:01:05+00:00"
+        }
+      ]
+    },
+    {
+      "ticker": "BAJAJFINSV",
+      "n_headlines": 5,
+      "sentiment_score": 0.0393,
+      "positive": 3,
+      "negative": 2,
+      "neutral": 0,
+      "latest_headlines": [
+        {
+          "title": "Bajaj Finserv Ltd (BOM:532978) (Q2 2027) Earnings Call Highlights: Consolidated PAT Jumps 25% ...",
+          "label": "positive",
+          "score": 0.927,
+          "published": "2026-11-05T05:12:02+00:00"
+        },
+        {
+          "title": "Why Bajaj Finserv Fell Even As Profit Rose",
+          "label": "negative",
+          "score": -0.94,
+          "published": "2026-10-27T16:05:46+00:00"
+        },
+        {
+          "title": "Microsoft Drops as Three-Zone Hyderabad Region Goes Live",
+          "label": "negative",
+          "score": -0.93,
+          "published": "2026-09-22T15:50:29+00:00"
+        },
+        {
+          "title": "Microsoft Stays Flat as Hyderabad Adds AI Capacity Without Water Cooling",
+          "label": "positive",
+          "score": 0.201,
+          "published": "2026-09-21T19:11:37+00:00"
+        },
+        {
+          "title": "Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights: Strong Growth Amid Insurance ...",
+          "label": "positive",
+          "score": 0.939,
+          "published": "2026-07-31T19:01:39+00:00"
+        }
+      ]
+    },
+    {
+      "ticker": "SHRIRAMFIN",
+      "n_headlines": 10,
+      "sentiment_score": 0.3174,
+      "positive": 5,
+      "negative": 1,
+      "neutral": 4,
+      "latest_headlines": [
+        {
+          "title": "Mitsubishi UFJ Financial Group (TSE:8306) Stock May Be 36% Undervalued Following Stake Review Denial",
+          "label": "negative",
+          "score": -0.924,
+          "published": "2026-10-15T13:13:47+00:00"
+        },
+        {
+          "title": "Shriram Finance denies reports of potential MUFG stake hike",
+          "label": "neutral",
+          "score": -0.033,
+          "published": "2026-10-14T11:57:55+00:00"
+        },
+        {
+          "title": "BofA to take 49.9% stake in Jio Credit for $1.9 billion in India push",
+          "label": "neutral",
+          "score": 0.06,
+          "published": "2026-08-12T16:37:26+00:00"
+        },
+        {
+          "title": "Shriram Finance Ltd (BOM:511218) Q1 2027 Earnings Call Highlights: Robust Profit Growth and ...",
+          "label": "positive",
+          "score": 0.939,
+          "published": "2026-07-24T21:02:52+00:00"
+        },
+        {
+          "title": "India's Shriram Finance expects lower borrowing costs after profit surge",
+          "label": "positive",
+          "score": 0.614,
+          "published": "2026-07-24T14:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "ticker": "HDFCLIFE",
+      "n_headlines": 2,
+      "sentiment_score": 0.725,
+      "positive": 2,
+      "negative": 0,
+      "neutral": 0,
+      "latest_headlines": [
+        {
+          "title": "HDFC Life Insurance Co Ltd (NSE:HDFCLIFE) Q4 2026 Earnings Call Highlights: Navigating Growth ...",
+          "label": "positive",
+          "score": 0.514,
+          "published": "2026-04-17T07:01:20+00:00"
+        },
+        {
+          "title": "HDFC Life Insurance Co Ltd (NSE:HDFCLIFE) Q3 2026 Earnings Call Highlights: Strong Retail ...",
+          "label": "positive",
+          "score": 0.936,
+          "published": "2026-01-15T17:00:52+00:00"
+        }
+      ]
+    }
+  ],
+  "note": "Recent headlines only; context, not a trading signal. Positive sentiment does not guarantee price increases."
+}

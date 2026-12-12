@@ -1,0 +1,18 @@
+# Environment and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Market data downloaded from Yahoo Finance: personal-use licence, do not redistribute.
+# Recreate with: python data_collection.py
+data/raw/
+data/processed/
+combined_stocks_fixed.csv
+
+# Local secrets / editor files
+.env
+.vscode/
+.idea/

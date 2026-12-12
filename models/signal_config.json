@@ -1,0 +1,7 @@
+{
+  "buy_threshold": 0.55,
+  "sell_threshold": 0.45,
+  "chosen_on": "documented default band (configurable)",
+  "validated_backtest_threshold": 0.5,
+  "validation_note": "Best threshold >= 0.50 by net Sharpe on the validation segment; see backtest_results.json. Check whether it achieved a positive net Sharpe before trusting any signal."
+}

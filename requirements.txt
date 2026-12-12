@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+streamlit
+plotly
+fastapi
+uvicorn
+httpx
+pytest
+yfinance
+lightgbm
+torch

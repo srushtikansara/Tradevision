@@ -1,0 +1,13 @@
+{
+  "family": "dl",
+  "name": "GRU",
+  "path": "models/dl_gru.pt",
+  "val_roc_auc": 0.5229419555031973,
+  "test_roc_auc": 0.5152805269641474,
+  "test_roc_auc_ci95": [
+    0.4978171843224082,
+    0.5336574532218903
+  ],
+  "selected_on": "validation ROC-AUC across all models",
+  "n_models_compared": 11
+}

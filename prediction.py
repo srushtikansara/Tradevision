@@ -1,140 +1,95 @@
+"""Inference. Uses build_features (no target) so the most recent bar is scored."""
+import logging
 import os
+
 import joblib
 import numpy as np
 import pandas as pd
 
-from feature_engineering import engineer_features
+from feature_engineering import build_features
 
+logger = logging.getLogger(__name__)
 MODEL_PATH = "models/best_model.joblib"
 
+# Thresholds on P(up). Configurable; NOT yet validated (Phase 9).
+BUY_STRONG, BUY, SELL = 0.70, 0.60, 0.40
 
-# -------------------------
-# Load Model
-# -------------------------
+
 def load_model():
     if not os.path.exists(MODEL_PATH):
         raise FileNotFoundError("Model not found. Run model_training.py first")
-
     data = joblib.load(MODEL_PATH)
-    return data["model"], data["features"]
+    if data.get("model") is None:
+        raise ValueError("Saved model is empty. Retrain with model_training.py")
+    return data["model"], data["features"], data
 
 
-# -------------------------
-# Signal Logic
-# -------------------------
 def get_signal(prob):
-    if prob > 0.70:
+    if prob > BUY_STRONG:
         return "STRONG BUY"
-    elif prob > 0.60:
+    if prob > BUY:
         return "BUY"
-    elif prob < 0.40:
+    if prob < SELL:
         return "SELL"
-    else:
-        return "HOLD"
+    return "HOLD"
 
 
-# -------------------------
-# Risk Logic (SAFE VERSION)
-# -------------------------
-def get_risk(vol, series):
-    if "volatility" not in series.columns:
-        return "MEDIUM"
-
-    pct = (series["volatility"] <= vol).mean()
-
+def get_risk(vol, vol_history):
+    """Percentile of current volatility within history (cutoffs 40/75; placeholder until Phase 8)."""
+    pct = (vol_history <= vol).mean()
     if pct > 0.75:
         return "HIGH"
-    elif pct > 0.40:
+    if pct > 0.40:
         return "MEDIUM"
-    else:
-        return "LOW"
+    return "LOW"
 
 
-# -------------------------
-# Predict All Stocks
-# -------------------------
 def predict_all_stocks(df_raw):
+    model, features, _ = load_model()
+    df = build_features(df_raw.copy())
 
-    model, features = load_model()
-
-    # Feature engineering
-    df = engineer_features(df_raw.copy())
-
-    # Keep latest row per stock
     latest = df.groupby("Stock").tail(1).copy()
-
-    # Ensure features exist
-    for f in features:
-        if f not in latest.columns:
-            latest[f] = 0
-
-    X = latest[features].fillna(0)
+    missing = [f for f in features if f not in latest.columns]
+    if missing:
+        raise ValueError(f"Missing model features: {missing}")
+    X = latest[features]
+    if X.isna().any().any():
+        raise ValueError("NaN in inference features")
 
     probs = model.predict_proba(X)[:, 1]
-
     latest["prob_up"] = probs
     latest["prob_down"] = 1 - probs
-
     latest["signal"] = latest["prob_up"].apply(get_signal)
+    # NOTE: this is P(up) as a percentage, not model accuracy or true confidence. Kept for
+    # backward compatibility; the dashboard labels it "P(up)".
     latest["confidence_pct"] = (latest["prob_up"] * 100).round(2)
 
-    # SAFE fallback columns
-    if "volatility" not in latest.columns:
-        latest["volatility"] = 0
-
-    latest["risk"] = latest["volatility"].apply(
-        lambda v: get_risk(v, latest)
-    )
-
-    # Ensure RSI exists (IMPORTANT FIX)
-    if "rsi" not in latest.columns:
-        latest["rsi"] = 0
-
+    # Per-stock volatility history (only rows up to and including the latest bar).
+    latest["risk"] = [
+        get_risk(row["volatility"], df.loc[df["Stock"] == row["Stock"], "volatility"])
+        for _, row in latest.iterrows()
+    ]
+    latest["risk_tier"] = latest["risk"]
     return latest.sort_values("prob_up", ascending=False)
 
 
-# -------------------------
-# Best Stock
-# -------------------------
 def predict_best_stock(df_raw):
-
-    df = predict_all_stocks(df_raw)
-
-    best = df.iloc[0]
-
+    best = predict_all_stocks(df_raw).iloc[0]
     result = {
-        "ticker": best["Stock"],
-        "stock": best["Stock"],
-        "signal": best["signal"],
+        "ticker": best["Stock"], "stock": best["Stock"], "signal": best["signal"],
         "confidence_pct": float(best["confidence_pct"]),
-        "close": float(best["close"]),
-        "volatility": float(best.get("volatility", 0)),
-        "risk_tier": best.get("risk", "MEDIUM"),
-        "latest_close": float(best["close"]),
-        "rsi": float(best.get("rsi", 0)),
+        "close": float(best["close"]), "latest_close": float(best["close"]),
+        "volatility": float(best["volatility"]), "risk_tier": best["risk"],
+        "rsi": float(best["rsi"]), "as_of": str(best["timestamp"]),
     }
-
-    print("\n===== TRADEVISION AI =====")
-    print(result)
-
+    logger.info("Best stock: %s", result)
     return result
 
 
-# -------------------------
-# CLI TEST
-# -------------------------
 if __name__ == "__main__":
-
     from tradevision_dataloading import load_stock_data
 
+    logging.basicConfig(level=logging.INFO)
     df = load_stock_data("combined_stocks.csv")
-
-    result_df = predict_all_stocks(df)
-
-    print("\n===== TOP PREDICTIONS =====")
-    print(result_df[[
-        "Stock", "prob_up", "signal", "confidence_pct", "risk"
-    ]].head(10))
-
-    print("\n===== BEST STOCK =====")
+    print(predict_all_stocks(df)[["Stock", "timestamp", "prob_up", "signal", "risk"]])
     print(predict_best_stock(df))

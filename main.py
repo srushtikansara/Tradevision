@@ -37,7 +37,7 @@ def run_predict_only(data_path: str):
     df_raw = load_stock_data(data_path)
 
     print("\nTOP STOCKS:")
-    print(predict_all_stocks(df_raw)[["Stock", "prob_up", "signal", "confidence"]].head(10))
+    print(predict_all_stocks(df_raw)[["Stock", "prob_up", "signal", "confidence_pct"]].head(10))
 
     return predict_best_stock(df_raw)
 

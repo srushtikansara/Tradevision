@@ -1,0 +1,168 @@
+{
+  "yearly": [
+    {
+      "year": 2020,
+      "test_rows": 11797,
+      "roc_auc": 0.5152333963413049,
+      "accuracy": 0.5118250402644741,
+      "rank_ic": 0.039102606699721223,
+      "ic_tstat": 3.0890758220334824,
+      "q5_minus_q1_bps_per_day_gross": 18.5824782607345
+    },
+    {
+      "year": 2021,
+      "test_rows": 11656,
+      "roc_auc": 0.5100739883537679,
+      "accuracy": 0.5084934797529169,
+      "rank_ic": 0.021332336165538316,
+      "ic_tstat": 1.8695814953325696,
+      "q5_minus_q1_bps_per_day_gross": 3.5104574777023236
+    },
+    {
+      "year": 2022,
+      "test_rows": 11656,
+      "roc_auc": 0.5131527323779578,
+      "accuracy": 0.5085792724776939,
+      "rank_ic": 0.017654873318885538,
+      "ic_tstat": 1.4685683460653882,
+      "q5_minus_q1_bps_per_day_gross": 4.651797305979543
+    },
+    {
+      "year": 2023,
+      "test_rows": 11515,
+      "roc_auc": 0.529382473486289,
+      "accuracy": 0.5256621797655232,
+      "rank_ic": 0.05257954120485772,
+      "ic_tstat": 4.478712849864183,
+      "q5_minus_q1_bps_per_day_gross": 12.690952800253484
+    },
+    {
+      "year": 2024,
+      "test_rows": 11562,
+      "roc_auc": 0.5129444446839307,
+      "accuracy": 0.5176440062272963,
+      "rank_ic": 0.02781130535154698,
+      "ic_tstat": 2.463575201515202,
+      "q5_minus_q1_bps_per_day_gross": 7.5738445580329925
+    },
+    {
+      "year": 2025,
+      "test_rows": 11703,
+      "roc_auc": 0.519319878463724,
+      "accuracy": 0.517388703751175,
+      "rank_ic": 0.032471945107722285,
+      "ic_tstat": 3.1233035961355924,
+      "q5_minus_q1_bps_per_day_gross": 6.4900220658259125
+    },
+    {
+      "year": 2026,
+      "test_rows": 10282,
+      "roc_auc": 0.5381850548413399,
+      "accuracy": 0.5302470336510406,
+      "rank_ic": 0.06213576156046319,
+      "ic_tstat": 4.740414611324267,
+      "q5_minus_q1_bps_per_day_gross": 17.582733668683126
+    }
+  ],
+  "yearly_summary": {
+    "years_positive_ic": 7,
+    "years": 7,
+    "mean_ic": 0.03615548134410503
+  },
+  "backtest_period": [
+    "2025-07-07",
+    "2026-11-20"
+  ],
+  "buy_and_hold": {
+    "total_return": 0.07326547615652323,
+    "annualized_return": 0.053641046434826256,
+    "annualized_volatility": 0.12737223590279081,
+    "sharpe": -0.03646936936683807,
+    "sortino": -0.04994893096501465,
+    "max_drawdown": -0.12117490948520326,
+    "win_rate": 0.6808510638297872,
+    "num_trades": 47,
+    "avg_exposure": 1.0,
+    "avg_daily_turnover": 0.002932551319648094,
+    "days": 341,
+    "gross_total_return": null,
+    "total_cost_drag": null
+  },
+  "long_only": {
+    "top_quintile_daily": {
+      "total_return": -0.07112712020516132,
+      "annualized_return": -0.05306624235579693,
+      "annualized_volatility": 0.032525397932216524,
+      "sharpe": -3.6584594987166907,
+      "sortino": -4.398480530238471,
+      "max_drawdown": -0.08707536973417374,
+      "win_rate": 0.4608695652173913,
+      "num_trades": 2300,
+      "avg_exposure": 0.2126411680289512,
+      "avg_daily_turnover": 0.28651650340051155,
+      "days": 341,
+      "gross_total_return": 0.07548422027341228,
+      "total_cost_drag": 0.1465531914893617,
+      "null_shifted_signal": {
+        "runs": 50,
+        "method": "circular time-shift of the real signal (same exposure and turnover)",
+        "total_return_mean": -0.11596568731288646,
+        "total_return_p5_p95": [
+          -0.14102131903867474,
+          -0.09061233780222194
+        ],
+        "sharpe_mean": -5.188284984979141
+      }
+    },
+    "top_quintile_5d_avg_prob": {
+      "total_return": -0.025959339870807452,
+      "annualized_return": -0.01924973689052023,
+      "annualized_volatility": 0.0327988853691217,
+      "sharpe": -2.5580270100241362,
+      "sortino": -3.2416135864193643,
+      "max_drawdown": -0.04487569781597556,
+      "win_rate": 0.509895227008149,
+      "num_trades": 859,
+      "avg_exposure": 0.21276595744680857,
+      "avg_daily_turnover": 0.10657016285019029,
+      "days": 341,
+      "gross_total_return": 0.028611976243111403,
+      "total_cost_drag": 0.05451063829787234,
+      "null_shifted_signal": {
+        "runs": 50,
+        "method": "circular time-shift of the real signal (same exposure and turnover)",
+        "total_return_mean": -0.03595509656723151,
+        "total_return_p5_p95": [
+          -0.05793847974101584,
+          -0.0156728159082378
+        ],
+        "sharpe_mean": -3.0676253424791526
+      }
+    },
+    "top_third_5d_avg_prob": {
+      "total_return": -0.006313752376506887,
+      "annualized_return": -0.0046697361458043485,
+      "annualized_volatility": 0.049972377674493036,
+      "sharpe": -1.369477727545556,
+      "sortino": -1.8379808415397765,
+      "max_drawdown": -0.057948034723684705,
+      "win_rate": 0.5286225402504472,
+      "num_trades": 1118,
+      "avg_exposure": 0.34042553191489355,
+      "avg_daily_turnover": 0.1385162538216759,
+      "days": 341,
+      "gross_total_return": 0.06664192999138674,
+      "total_cost_drag": 0.07085106382978723,
+      "null_shifted_signal": {
+        "runs": 50,
+        "method": "circular time-shift of the real signal (same exposure and turnover)",
+        "total_return_mean": -0.037741423343750045,
+        "total_return_p5_p95": [
+          -0.0640009491432007,
+          -0.011114918009453665
+        ],
+        "sharpe_mean": -2.0364512830158925
+      }
+    }
+  }
+}
