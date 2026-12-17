@@ -3,81 +3,105 @@
   "threshold_table_validation": [
     {
       "threshold": 0.5,
-      "val_sharpe": -0.20335784443493138,
-      "val_trades": 1644,
-      "val_total_return": 0.05524629232308875
+      "val_sharpe": 0.29955138021013306,
+      "val_trades": 1024,
+      "val_total_return": 0.13149802342270167
     },
     {
       "threshold": 0.505,
-      "val_sharpe": -0.333835366914355,
-      "val_trades": 1678,
-      "val_total_return": 0.0444122542089167
+      "val_sharpe": 0.20619864778178895,
+      "val_trades": 1169,
+      "val_total_return": 0.11457525010024261
     },
     {
       "threshold": 0.51,
-      "val_sharpe": -0.3787415565417506,
-      "val_trades": 1572,
-      "val_total_return": 0.04850095709642499
+      "val_sharpe": 0.14482612360452674,
+      "val_trades": 1304,
+      "val_total_return": 0.10455078021434239
     },
     {
       "threshold": 0.515,
-      "val_sharpe": -0.5353184612934617,
-      "val_trades": 1405,
-      "val_total_return": 0.044270209726617216
+      "val_sharpe": 0.0720768140832046,
+      "val_trades": 1356,
+      "val_total_return": 0.09447329454629272
     },
     {
       "threshold": 0.52,
-      "val_sharpe": -0.2571968886066979,
-      "val_trades": 1222,
-      "val_total_return": 0.07242868129868185
+      "val_sharpe": 0.06832625308350203,
+      "val_trades": 1369,
+      "val_total_return": 0.09419342412513787
     },
     {
       "threshold": 0.525,
-      "val_sharpe": -0.3123536109780119,
-      "val_trades": 968,
-      "val_total_return": 0.07331140810239978
+      "val_sharpe": -0.057617217752936725,
+      "val_trades": 1319,
+      "val_total_return": 0.08201090188789073
     },
     {
       "threshold": 0.53,
-      "val_sharpe": -0.621486492615184,
-      "val_trades": 715,
-      "val_total_return": 0.06407009422534249
+      "val_sharpe": -0.1406896780689462,
+      "val_trades": 1188,
+      "val_total_return": 0.07723276520785194
     },
     {
       "threshold": 0.535,
-      "val_sharpe": -1.392832669298809,
-      "val_trades": 486,
-      "val_total_return": 0.04750218081479729
+      "val_sharpe": -0.10389064532743342,
+      "val_trades": 1016,
+      "val_total_return": 0.08230378883532241
     },
     {
       "threshold": 0.54,
-      "val_sharpe": -2.166000433774605,
-      "val_trades": 325,
-      "val_total_return": 0.04042608633860789
+      "val_sharpe": -0.5947715996403145,
+      "val_trades": 785,
+      "val_total_return": 0.06005138993254544
     },
     {
       "threshold": 0.545,
-      "val_sharpe": -3.600435975819956,
-      "val_trades": 199,
-      "val_total_return": 0.028987868877746292
+      "val_sharpe": -0.8886053873115746,
+      "val_trades": 625,
+      "val_total_return": 0.05634995164686174
     },
     {
       "threshold": 0.55,
-      "val_sharpe": -5.285632688874344,
-      "val_trades": 121,
-      "val_total_return": 0.026910276388757426
+      "val_sharpe": -1.6094467823340648,
+      "val_trades": 436,
+      "val_total_return": 0.039936955783926864
     },
     {
       "threshold": 0.555,
-      "val_sharpe": -8.46802209717047,
-      "val_trades": 61,
-      "val_total_return": 0.016325642892540904
+      "val_sharpe": -2.8382690932862107,
+      "val_trades": 328,
+      "val_total_return": 0.02616831980184009
     },
     {
       "threshold": 0.56,
-      "val_sharpe": -16.903336005330175,
-      "val_trades": 33,
-      "val_total_return": 0.007975032682170369
+      "val_sharpe": -4.195933057269537,
+      "val_trades": 233,
+      "val_total_return": 0.01987286894720075
+    },
+    {
+      "threshold": 0.565,
+      "val_sharpe": -6.159694414873915,
+      "val_trades": 150,
+      "val_total_return": 0.01662920622702657
+    },
+    {
+      "threshold": 0.57,
+      "val_sharpe": -11.225675914832744,
+      "val_trades": 96,
+      "val_total_return": 0.012121603731030328
+    },
+    {
+      "threshold": 0.575,
+      "val_sharpe": -17.153043578025244,
+      "val_trades": 51,
+      "val_total_return": 0.0076114657093218074
+    },
+    {
+      "threshold": 0.58,
+      "val_sharpe": -28.675712415838248,
+      "val_trades": 23,
+      "val_total_return": 0.004806639790185141
     }
   ],
   "buy_and_hold": {
@@ -96,44 +120,44 @@
     "total_cost_drag": null
   },
   "ml_strategy": {
-    "total_return": -0.03175163069463227,
-    "annualized_return": -0.02342732390572755,
-    "annualized_volatility": 0.08625588171669717,
-    "sharpe": -0.9852981688509654,
-    "sortino": -1.2831332660492485,
-    "max_drawdown": -0.1022821526914931,
-    "win_rate": 0.5366999412800939,
-    "num_trades": 1703,
-    "avg_exposure": 0.5123751628310899,
-    "avg_daily_turnover": 0.20972644376899693,
+    "total_return": -0.008558053866148274,
+    "annualized_return": -0.006294713623102299,
+    "annualized_volatility": 0.10307186925402934,
+    "sharpe": -0.6404068858428531,
+    "sortino": -0.8491179189386463,
+    "max_drawdown": -0.12694306161187252,
+    "win_rate": 0.613614573346117,
+    "num_trades": 1043,
+    "avg_exposure": 0.7294212517833883,
+    "avg_daily_turnover": 0.12753551268531726,
     "days": 343,
-    "gross_total_return": 0.07856045385847965,
-    "total_cost_drag": 0.10790425531914892
+    "gross_total_return": 0.05867762898555684,
+    "total_cost_drag": 0.06561702127659574
   },
   "null_baseline_shifted_signal": {
     "runs": 100,
     "method": "circular time-shift of the real signal (same exposure and turnover)",
-    "total_return_mean": -0.04747113774033874,
+    "total_return_mean": 0.015177384720145732,
     "total_return_p5_p95": [
-      -0.07569907202337499,
-      -0.019247261978454187
+      -0.01384102210886023,
+      0.04307480150140056
     ],
-    "sharpe_mean": -1.4392229763138078
+    "sharpe_mean": -0.5250681654847604
   },
   "ml_strategy_signal_bands": {
-    "total_return": -0.002721321094031781,
-    "annualized_return": -0.0020000605204612,
-    "annualized_volatility": 0.01061191235837951,
-    "sharpe": -6.308551453771712,
-    "sortino": -6.770077780484458,
-    "max_drawdown": -0.010679890719900387,
-    "win_rate": 0.51,
-    "num_trades": 100,
-    "avg_exposure": 0.009490726381738106,
-    "avg_daily_turnover": 0.012406178276781837,
+    "total_return": -0.028468095036342955,
+    "annualized_return": -0.02099528332096956,
+    "annualized_volatility": 0.02568398108138386,
+    "sharpe": -3.3440271535297152,
+    "sortino": -3.847048660977214,
+    "max_drawdown": -0.04546862922904982,
+    "win_rate": 0.501123595505618,
+    "num_trades": 445,
+    "avg_exposure": 0.0601699646423919,
+    "avg_daily_turnover": 0.05514546244029527,
     "days": 343,
-    "gross_total_return": 0.0036646392790060656,
-    "total_cost_drag": 0.006382978723404255
+    "gross_total_return": -0.0005107188762910608,
+    "total_cost_drag": 0.028372340425531915
   },
   "signal_band_buy_threshold": 0.55,
   "technical_strategy": {

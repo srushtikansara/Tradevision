@@ -3,107 +3,107 @@
   "experiments": {
     "A_dir_1d_base_features": {
       "rows": {
-        "train": 73990,
-        "val": 15792,
-        "test": 16016
+        "train": 74401,
+        "val": 15839,
+        "test": 16121
       },
       "n_features": 37,
-      "test_up_rate": 0.49356893106893107,
-      "majority_accuracy_test": 0.5064310689310689,
+      "test_up_rate": 0.4946343278952919,
+      "majority_accuracy_test": 0.5053656721047082,
       "models": {
         "Logistic Regression": {
-          "val_roc_auc": 0.5097302909090443,
+          "val_roc_auc": 0.5077271687935961,
           "best_params": {
             "C": 0.0005
           },
           "test": {
-            "roc_auc": 0.5081218367135751,
-            "accuracy": 0.5035589410589411,
-            "balanced_accuracy": 0.5063498933324787,
-            "precision": 0.49799686465772514,
-            "recall": 0.7233396584440228,
-            "f1": 0.5898798163717955,
-            "log_loss": 0.6935794023911896,
-            "brier": 0.25021543697195686,
-            "pred_up_rate": 0.7169080919080919
+            "roc_auc": 0.5075015803324718,
+            "accuracy": 0.5025742819924323,
+            "balanced_accuracy": 0.5048011844312107,
+            "precision": 0.4980271810609382,
+            "recall": 0.7123150238274392,
+            "f1": 0.5862015583879457,
+            "log_loss": 0.6935879155432626,
+            "brier": 0.2502195671944898,
+            "pred_up_rate": 0.7074623162334843
           },
           "test_roc_auc_ci95": [
-            0.4915141690564058,
-            0.524378309261533
+            0.49305303915632753,
+            0.524278583225265
           ],
-          "test_rank_ic": 0.02704071551802553,
-          "test_rank_ic_tstat": 2.486796800972429,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 8.694963214915175
+          "test_rank_ic": 0.025992001938012994,
+          "test_rank_ic_tstat": 2.4173489290762467,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 8.329283552214894
         },
         "LightGBM": {
-          "val_roc_auc": 0.5195824302178899,
+          "val_roc_auc": 0.5184537402802081,
           "best_params": {
             "subsample_freq": 1,
-            "subsample": 0.7,
+            "subsample": 1.0,
             "reg_lambda": 20,
-            "num_leaves": 16,
-            "min_child_samples": 100,
+            "num_leaves": 8,
+            "min_child_samples": 300,
             "learning_rate": 0.01,
-            "colsample_bytree": 0.8
+            "colsample_bytree": 0.5
           },
           "test": {
-            "roc_auc": 0.5078448450581827,
-            "accuracy": 0.5019355644355644,
-            "balanced_accuracy": 0.504025846004025,
-            "precision": 0.4966069745523091,
-            "recall": 0.6665401644528779,
-            "f1": 0.5691601404266811,
-            "log_loss": 0.6937186011297409,
-            "brier": 0.2502847660541202,
-            "pred_up_rate": 0.6624625374625375
+            "roc_auc": 0.5149168977401669,
+            "accuracy": 0.503442714471807,
+            "balanced_accuracy": 0.5052835810529305,
+            "precision": 0.498568129330254,
+            "recall": 0.6768246802106848,
+            "f1": 0.5741794776317889,
+            "log_loss": 0.6930744364454257,
+            "brier": 0.24996347799224597,
+            "pred_up_rate": 0.6714843992308169
           },
           "test_roc_auc_ci95": [
-            0.4895033316848332,
-            0.5242615616413342
+            0.4978956466408821,
+            0.5304649323561884
           ],
-          "test_rank_ic": 0.014316462205111936,
-          "test_rank_ic_tstat": 1.3211193069398492,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 5.87317565505645
+          "test_rank_ic": 0.021851839694237356,
+          "test_rank_ic_tstat": 2.019542115312466,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 7.7252177255028345
         }
       },
       "selected_on_validation": "LightGBM"
     },
     "B_dir_1d_market_features": {
       "rows": {
-        "train": 73990,
-        "val": 15792,
-        "test": 16016
+        "train": 74401,
+        "val": 15839,
+        "test": 16121
       },
       "n_features": 51,
-      "test_up_rate": 0.49356893106893107,
-      "majority_accuracy_test": 0.5064310689310689,
+      "test_up_rate": 0.4946343278952919,
+      "majority_accuracy_test": 0.5053656721047082,
       "models": {
         "Logistic Regression": {
-          "val_roc_auc": 0.5080093186114287,
+          "val_roc_auc": 0.5078074687928626,
           "best_params": {
             "C": 0.0005
           },
           "test": {
-            "roc_auc": 0.5123243584761747,
-            "accuracy": 0.5086788211788211,
-            "balanced_accuracy": 0.5101292541945092,
-            "precision": 0.5018344883815736,
-            "recall": 0.6228969006957622,
-            "f1": 0.5558503132584524,
-            "log_loss": 0.6933544411114752,
-            "brier": 0.25010265574653406,
-            "pred_up_rate": 0.6126373626373627
+            "roc_auc": 0.5100645158628806,
+            "accuracy": 0.5068544134979219,
+            "balanced_accuracy": 0.5080292557538402,
+            "precision": 0.5012214983713354,
+            "recall": 0.6175068974166039,
+            "f1": 0.5533205978199798,
+            "log_loss": 0.693497250094549,
+            "brier": 0.2501738945759817,
+            "pred_up_rate": 0.6093914769555239
           },
           "test_roc_auc_ci95": [
-            0.4979627223869287,
-            0.5297638298594707
+            0.4927736139587564,
+            0.5249866461322691
           ],
-          "test_rank_ic": 0.034161807891365366,
-          "test_rank_ic_tstat": 3.1257941359755277,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 7.25439865127524
+          "test_rank_ic": 0.034803487915187156,
+          "test_rank_ic_tstat": 3.1678168143300716,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 6.2099158877058125
         },
         "LightGBM": {
-          "val_roc_auc": 0.5415306298901376,
+          "val_roc_auc": 0.5377800653816753,
           "best_params": {
             "subsample_freq": 1,
             "subsample": 0.7,
@@ -114,197 +114,63 @@
             "colsample_bytree": 0.5
           },
           "test": {
-            "roc_auc": 0.5219244587920715,
-            "accuracy": 0.5009365634365635,
-            "balanced_accuracy": 0.5036885275624243,
-            "precision": 0.49615182788175616,
-            "recall": 0.7176470588235294,
-            "f1": 0.586690108071772,
-            "log_loss": 0.6923799735040232,
-            "brier": 0.24961980669418038,
-            "pred_up_rate": 0.7139110889110889
+            "roc_auc": 0.5261892330878104,
+            "accuracy": 0.511568761243099,
+            "balanced_accuracy": 0.5132341395899753,
+            "precision": 0.5047348484848485,
+            "recall": 0.6684223727113118,
+            "f1": 0.5751591669364411,
+            "log_loss": 0.6920363232361404,
+            "brier": 0.2494477590908088,
+            "pred_up_rate": 0.6550462130140811
           },
           "test_roc_auc_ci95": [
-            0.49936466864816276,
-            0.5532841033482323
+            0.5028538732741537,
+            0.5534412087821239
           ],
-          "test_rank_ic": 0.04255149982965502,
-          "test_rank_ic_tstat": 3.689618549983509,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 9.182026843418228
+          "test_rank_ic": 0.04857179196535185,
+          "test_rank_ic_tstat": 4.237645946479224,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 10.44995279760872
         }
       },
       "selected_on_validation": "LightGBM"
     },
     "C_rel_1d_market_features": {
       "rows": {
-        "train": 73990,
-        "val": 15792,
-        "test": 16016
+        "train": 74401,
+        "val": 15839,
+        "test": 16121
       },
       "n_features": 51,
-      "test_up_rate": 0.4878871128871129,
-      "majority_accuracy_test": 0.512112887112887,
+      "test_up_rate": 0.48787296073444575,
+      "majority_accuracy_test": 0.5121270392655543,
       "models": {
         "Logistic Regression": {
-          "val_roc_auc": 0.5136083173879755,
+          "val_roc_auc": 0.5138941220783766,
           "best_params": {
             "C": 0.0005
           },
           "test": {
-            "roc_auc": 0.5254735387318681,
-            "accuracy": 0.5211038961038961,
-            "balanced_accuracy": 0.5133521030628786,
-            "precision": 0.5250173731758165,
-            "recall": 0.19337087279242385,
-            "f1": 0.2826412270856715,
-            "log_loss": 0.6920158480143292,
-            "brier": 0.24943462364083466,
-            "pred_up_rate": 0.1796953046953047
+            "roc_auc": 0.5274348933307706,
+            "accuracy": 0.5234786923888096,
+            "balanced_accuracy": 0.5158458954276872,
+            "precision": 0.5306943978530695,
+            "recall": 0.20114431023521934,
+            "f1": 0.2917204499354601,
+            "log_loss": 0.6919072284897707,
+            "brier": 0.24938040859586608,
+            "pred_up_rate": 0.1849140872154333
           },
           "test_roc_auc_ci95": [
-            0.5141794451323833,
-            0.5356298520380033
+            0.5152836271210922,
+            0.538378460486575
           ],
-          "test_rank_ic": 0.04841338717521492,
-          "test_rank_ic_tstat": 4.090114530316922,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 8.663838611291789
+          "test_rank_ic": 0.050144880507634174,
+          "test_rank_ic_tstat": 4.2850407010312335,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 9.302753196195605
         },
         "LightGBM": {
-          "val_roc_auc": 0.5183611274824702,
-          "best_params": {
-            "subsample_freq": 1,
-            "subsample": 1.0,
-            "reg_lambda": 1,
-            "num_leaves": 8,
-            "min_child_samples": 300,
-            "learning_rate": 0.05,
-            "colsample_bytree": 0.5
-          },
-          "test": {
-            "roc_auc": 0.5297151081593652,
-            "accuracy": 0.5260989010989011,
-            "balanced_accuracy": 0.5215556057762635,
-            "precision": 0.522417934347478,
-            "recall": 0.334015868953161,
-            "f1": 0.40749414519906324,
-            "log_loss": 0.6917531224435225,
-            "brier": 0.24930301009596761,
-            "pred_up_rate": 0.31193806193806195
-          },
-          "test_roc_auc_ci95": [
-            0.5205090705114751,
-            0.5386697047540316
-          ],
-          "test_rank_ic": 0.05101373041779096,
-          "test_rank_ic_tstat": 5.031658284104536,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 12.853485272548681
-        }
-      },
-      "selected_on_validation": "LightGBM"
-    },
-    "D_dir_5d_market_features": {
-      "rows": {
-        "train": 73849,
-        "val": 15745,
-        "test": 16016
-      },
-      "n_features": 51,
-      "test_up_rate": 0.49662837162837165,
-      "majority_accuracy_test": 0.5033716283716283,
-      "models": {
-        "Logistic Regression": {
-          "val_roc_auc": 0.5020801073485098,
-          "best_params": {
-            "C": 0.5
-          },
-          "test": {
-            "roc_auc": 0.4884421163441214,
-            "accuracy": 0.4991258741258741,
-            "balanced_accuracy": 0.5017658282831565,
-            "precision": 0.49761871410561703,
-            "recall": 0.8932612522001508,
-            "f1": 0.639168765743073,
-            "log_loss": 0.6976791260267994,
-            "brier": 0.25224635363892245,
-            "pred_up_rate": 0.8914835164835165
-          },
-          "test_roc_auc_ci95": [
-            0.4687609462057295,
-            0.5073403810637571
-          ],
-          "test_rank_ic": 0.007513003656790771,
-          "test_rank_ic_tstat": 0.699563688307504,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 9.669033815906747
-        },
-        "LightGBM": {
-          "val_roc_auc": 0.514940047413252,
-          "best_params": {
-            "subsample_freq": 1,
-            "subsample": 1.0,
-            "reg_lambda": 1,
-            "num_leaves": 8,
-            "min_child_samples": 300,
-            "learning_rate": 0.05,
-            "colsample_bytree": 0.5
-          },
-          "test": {
-            "roc_auc": 0.490424661476025,
-            "accuracy": 0.4885739260739261,
-            "balanced_accuracy": 0.490439928497319,
-            "precision": 0.49047504219918014,
-            "recall": 0.7671611767664068,
-            "f1": 0.5983819563618534,
-            "log_loss": 0.7262881900172382,
-            "brier": 0.2649427296596729,
-            "pred_up_rate": 0.7767857142857143
-          },
-          "test_roc_auc_ci95": [
-            0.463717451063757,
-            0.5166018005026961
-          ],
-          "test_rank_ic": 0.008503101766136147,
-          "test_rank_ic_tstat": 0.8506958288215558,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 3.803018313162216
-        }
-      },
-      "selected_on_validation": "LightGBM"
-    },
-    "E_rel_5d_market_features": {
-      "rows": {
-        "train": 73849,
-        "val": 15745,
-        "test": 16016
-      },
-      "n_features": 51,
-      "test_up_rate": 0.4893856143856144,
-      "majority_accuracy_test": 0.5106143856143857,
-      "models": {
-        "Logistic Regression": {
-          "val_roc_auc": 0.5036395407776174,
-          "best_params": {
-            "C": 0.005
-          },
-          "test": {
-            "roc_auc": 0.5101582448095578,
-            "accuracy": 0.5051823176823177,
-            "balanced_accuracy": 0.4988659290470621,
-            "precision": 0.486586493987049,
-            "recall": 0.20132686909926,
-            "f1": 0.2848118400866348,
-            "log_loss": 0.6930130827973614,
-            "brier": 0.2499325076642378,
-            "pred_up_rate": 0.20248501498501498
-          },
-          "test_roc_auc_ci95": [
-            0.500520890901447,
-            0.5204047065279167
-          ],
-          "test_rank_ic": 0.0344685324892139,
-          "test_rank_ic_tstat": 3.1288381874487423,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 25.426244013713138
-        },
-        "LightGBM": {
-          "val_roc_auc": 0.5172082966091025,
+          "val_roc_auc": 0.5160060616899315,
           "best_params": {
             "subsample_freq": 1,
             "subsample": 1.0,
@@ -315,167 +181,301 @@
             "colsample_bytree": 0.8
           },
           "test": {
-            "roc_auc": 0.515561841024947,
-            "accuracy": 0.508429070929071,
-            "balanced_accuracy": 0.5042464672394167,
-            "precision": 0.4963924963924964,
-            "recall": 0.30722122990558814,
-            "f1": 0.37954133501457954,
-            "log_loss": 0.6926421685812078,
-            "brier": 0.24974738831022922,
-            "pred_up_rate": 0.30288461538461536
+            "roc_auc": 0.5305931273624191,
+            "accuracy": 0.527324607654612,
+            "balanced_accuracy": 0.522852377757901,
+            "precision": 0.5241189210474503,
+            "recall": 0.3384615384615385,
+            "f1": 0.41131025957972805,
+            "log_loss": 0.6917619971661483,
+            "brier": 0.24930662097436837,
+            "pred_up_rate": 0.31505489733887476
           },
           "test_roc_auc_ci95": [
-            0.5052562069177008,
-            0.5245619913756986
+            0.5209503372235517,
+            0.5400730878568851
           ],
-          "test_rank_ic": 0.030991802834764517,
-          "test_rank_ic_tstat": 3.370626953967252,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 18.690549992774177
+          "test_rank_ic": 0.054127523846158876,
+          "test_rank_ic_tstat": 5.355135682526486,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 14.417903533636064
+        }
+      },
+      "selected_on_validation": "LightGBM"
+    },
+    "D_dir_5d_market_features": {
+      "rows": {
+        "train": 74260,
+        "val": 15839,
+        "test": 16074
+      },
+      "n_features": 51,
+      "test_up_rate": 0.500622122682593,
+      "majority_accuracy_test": 0.500622122682593,
+      "models": {
+        "Logistic Regression": {
+          "val_roc_auc": 0.5031224340367041,
+          "best_params": {
+            "C": 0.5
+          },
+          "test": {
+            "roc_auc": 0.4919805963064046,
+            "accuracy": 0.5017419435112604,
+            "balanced_accuracy": 0.5012562144826576,
+            "precision": 0.501327557294578,
+            "recall": 0.891636634770722,
+            "f1": 0.64179972270674,
+            "log_loss": 0.6970838703008244,
+            "brier": 0.2519490311851566,
+            "pred_up_rate": 0.8903819833271122
+          },
+          "test_roc_auc_ci95": [
+            0.47278763541135266,
+            0.5102420025779122
+          ],
+          "test_rank_ic": 0.0064197653144447715,
+          "test_rank_ic_tstat": 0.5959248159752623,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 10.850988323933976
+        },
+        "LightGBM": {
+          "val_roc_auc": 0.5143907176869916,
+          "best_params": {
+            "subsample_freq": 1,
+            "subsample": 1.0,
+            "reg_lambda": 1,
+            "num_leaves": 16,
+            "min_child_samples": 300,
+            "learning_rate": 0.03,
+            "colsample_bytree": 0.8
+          },
+          "test": {
+            "roc_auc": 0.4974493317562237,
+            "accuracy": 0.49539629214881176,
+            "balanced_accuracy": 0.49506118818665146,
+            "precision": 0.49741225942099304,
+            "recall": 0.7643842425748726,
+            "f1": 0.6026551707245383,
+            "log_loss": 0.7180505734385283,
+            "brier": 0.2614049458219079,
+            "pred_up_rate": 0.7693169092945129
+          },
+          "test_roc_auc_ci95": [
+            0.4740954519374407,
+            0.5192598844500483
+          ],
+          "test_rank_ic": 0.021749751460224443,
+          "test_rank_ic_tstat": 2.1128774930268945,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 15.675078552011072
+        }
+      },
+      "selected_on_validation": "LightGBM"
+    },
+    "E_rel_5d_market_features": {
+      "rows": {
+        "train": 74260,
+        "val": 15839,
+        "test": 16074
+      },
+      "n_features": 51,
+      "test_up_rate": 0.48936170212765956,
+      "majority_accuracy_test": 0.5106382978723405,
+      "models": {
+        "Logistic Regression": {
+          "val_roc_auc": 0.5045288020651686,
+          "best_params": {
+            "C": 0.005
+          },
+          "test": {
+            "roc_auc": 0.5093323803583315,
+            "accuracy": 0.5048525569242255,
+            "balanced_accuracy": 0.4985433087549792,
+            "precision": 0.4857841638642617,
+            "recall": 0.2020086448004068,
+            "f1": 0.2853551225644249,
+            "log_loss": 0.693082647355762,
+            "brier": 0.24996732778222575,
+            "pred_up_rate": 0.2034963294761727
+          },
+          "test_roc_auc_ci95": [
+            0.49815438768103554,
+            0.5212023184143368
+          ],
+          "test_rank_ic": 0.031613286516008164,
+          "test_rank_ic_tstat": 2.901685372326145,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 19.651113849352857
+        },
+        "LightGBM": {
+          "val_roc_auc": 0.513547691941348,
+          "best_params": {
+            "subsample_freq": 1,
+            "subsample": 0.7,
+            "reg_lambda": 1,
+            "num_leaves": 16,
+            "min_child_samples": 100,
+            "learning_rate": 0.05,
+            "colsample_bytree": 0.5
+          },
+          "test": {
+            "roc_auc": 0.514830448883318,
+            "accuracy": 0.5100161751897474,
+            "balanced_accuracy": 0.5067034282566318,
+            "precision": 0.49909616775126536,
+            "recall": 0.3510043224002034,
+            "f1": 0.4121510673234811,
+            "log_loss": 0.6936142558192341,
+            "brier": 0.25022705870510614,
+            "pred_up_rate": 0.3441582680104517
+          },
+          "test_roc_auc_ci95": [
+            0.5070515615885032,
+            0.5236219875067467
+          ],
+          "test_rank_ic": 0.02536179819573184,
+          "test_rank_ic_tstat": 2.988253533827899,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 14.042657171718128
         }
       },
       "selected_on_validation": "LightGBM"
     },
     "C0_rel_1d_base_features_only": {
       "rows": {
-        "train": 73990,
-        "val": 15792,
-        "test": 16016
+        "train": 74401,
+        "val": 15839,
+        "test": 16121
       },
       "n_features": 37,
-      "test_up_rate": 0.4878871128871129,
-      "majority_accuracy_test": 0.512112887112887,
+      "test_up_rate": 0.48787296073444575,
+      "majority_accuracy_test": 0.5121270392655543,
       "models": {
         "Logistic Regression": {
-          "val_roc_auc": 0.5102897549756931,
+          "val_roc_auc": 0.5110360375092191,
           "best_params": {
             "C": 0.0005
           },
           "test": {
-            "roc_auc": 0.5223344272252324,
-            "accuracy": 0.5163586413586414,
-            "balanced_accuracy": 0.507214681106514,
-            "precision": 0.5173469387755102,
-            "recall": 0.1297670847197338,
-            "f1": 0.20748925721301412,
-            "log_loss": 0.6922934134895382,
-            "brier": 0.24957328879377416,
-            "pred_up_rate": 0.12237762237762238
+            "roc_auc": 0.5237015781082905,
+            "accuracy": 0.5172135723590348,
+            "balanced_accuracy": 0.5082117010896081,
+            "precision": 0.5197685631629702,
+            "recall": 0.13706293706293707,
+            "f1": 0.21692323171345207,
+            "log_loss": 0.6922195987346239,
+            "brier": 0.24953642147558586,
+            "pred_up_rate": 0.12865206873022766
           },
           "test_roc_auc_ci95": [
-            0.5130320266124488,
-            0.5329852913305098
+            0.5134636209786514,
+            0.5322421665341536
           ],
-          "test_rank_ic": 0.05012214617960291,
-          "test_rank_ic_tstat": 4.327876665071723,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 6.944306248254805
+          "test_rank_ic": 0.050014239813881756,
+          "test_rank_ic_tstat": 4.356673343091686,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 7.194741815983593
         },
         "LightGBM": {
-          "val_roc_auc": 0.512359824271639,
+          "val_roc_auc": 0.5097144021292173,
           "best_params": {
             "subsample_freq": 1,
-            "subsample": 1.0,
+            "subsample": 0.7,
             "reg_lambda": 20,
-            "num_leaves": 8,
-            "min_child_samples": 300,
+            "num_leaves": 16,
+            "min_child_samples": 100,
             "learning_rate": 0.01,
-            "colsample_bytree": 0.5
+            "colsample_bytree": 0.8
           },
           "test": {
-            "roc_auc": 0.5220710727661235,
-            "accuracy": 0.5181068931068931,
-            "balanced_accuracy": 0.5098629704891345,
-            "precision": 0.5187940485512921,
-            "recall": 0.1695674430509342,
-            "f1": 0.25559413580246915,
-            "log_loss": 0.6922926709125341,
-            "brier": 0.24957298442503217,
-            "pred_up_rate": 0.15946553446553446
+            "roc_auc": 0.5241765721945426,
+            "accuracy": 0.519074499100552,
+            "balanced_accuracy": 0.5122535245321979,
+            "precision": 0.5159000567859171,
+            "recall": 0.23102352193261283,
+            "f1": 0.3191358566786687,
+            "log_loss": 0.69214774621915,
+            "brier": 0.24950056740524468,
+            "pred_up_rate": 0.21847279945412815
           },
           "test_roc_auc_ci95": [
-            0.5131271960495085,
-            0.5317986352835832
+            0.5160580076756084,
+            0.5340044676349945
           ],
-          "test_rank_ic": 0.04558031282186333,
-          "test_rank_ic_tstat": 4.40548217607066,
-          "test_top_minus_bottom_quintile_bps_per_day_gross": 10.926420374682369
+          "test_rank_ic": 0.044497854156119995,
+          "test_rank_ic_tstat": 4.408719941765577,
+          "test_top_minus_bottom_quintile_bps_per_day_gross": 13.452346938537534
         }
       },
-      "selected_on_validation": "LightGBM"
+      "selected_on_validation": "Logistic Regression"
     },
     "S_permutation_null_on_C": {
       "n_shuffles": 20,
-      "null_auc_mean": 0.5014070182211922,
-      "null_auc_sd": 0.006074789814465571,
+      "null_auc_mean": 0.5027165401987019,
+      "null_auc_sd": 0.0055577293984559375,
       "null_auc_min_max": [
-        0.4911842061657008,
-        0.5162205189205477
+        0.4931784300970347,
+        0.513566291882888
       ],
-      "null_rank_ic_mean": 0.0011950101430443156,
-      "null_rank_ic_sd": 0.011957147327408966,
+      "null_rank_ic_mean": 0.00593663336597954,
+      "null_rank_ic_sd": 0.0102106847744403,
       "null_aucs": [
-        0.5019643338939787,
-        0.4951893440312179,
-        0.5017040142094229,
-        0.49975132011912915,
-        0.5032788671656241,
-        0.5162205189205477,
-        0.4953106804030081,
-        0.5019528813257418,
-        0.49429916429954246,
-        0.5013442647004948,
-        0.5053132427201141,
-        0.49308688498694375,
-        0.5116372838078098,
-        0.5051186270748574,
-        0.4976924557283343,
-        0.4911842061657008,
-        0.4999503592018453,
-        0.5083139404218053,
-        0.5048891154229771,
-        0.49993885982474634
+        0.4931784300970347,
+        0.5038164773035281,
+        0.5018035853329194,
+        0.5049377793629908,
+        0.49677526710428405,
+        0.5101338539895623,
+        0.49693127300817574,
+        0.5046072254912107,
+        0.497693376479053,
+        0.5090664532789269,
+        0.5000395096886905,
+        0.5116537950245668,
+        0.5011325982421384,
+        0.5053237669219435,
+        0.49721383927911417,
+        0.513566291882888,
+        0.5018648095649946,
+        0.5020155254365085,
+        0.5075038377760365,
+        0.49507310870947235
       ],
       "null_ics": [
-        0.00028263160422488566,
-        -0.009708486616685556,
-        -0.0029309197210195654,
-        -0.0027879709722672175,
-        0.006988796990229814,
-        0.029280963107457297,
-        -0.013657683486116323,
-        0.0028961457311621557,
-        -0.014963899952888174,
-        0.0026162328241254077,
-        0.005583535714261338,
-        -0.009718492187831926,
-        0.02207839731488255,
-        0.01350078008389804,
-        -0.007221735883220693,
-        -0.013943826368196495,
-        -0.0027350512075954006,
-        0.01200973878869113,
-        0.013929790835683681,
-        -0.0075987437379086385
+        -0.01136727715679912,
+        0.010227121345695497,
+        0.0038708428305216525,
+        0.007269087710158021,
+        -0.0129242035103223,
+        0.01730551895412544,
+        -0.0046847656302136855,
+        0.010350952452693647,
+        0.005638505111240226,
+        0.008811271479142187,
+        0.004911672222876185,
+        0.01966328590862138,
+        0.00501398533327484,
+        0.01725269462603266,
+        -0.007962911725167223,
+        0.028627486522109714,
+        0.006589571015666907,
+        0.0036592044910042777,
+        0.00991294819617649,
+        -0.00343232285724596
       ],
-      "real_auc": 0.5297151081593652,
-      "real_rank_ic": 0.05101373041779096,
+      "real_auc": 0.5305931273624191,
+      "real_rank_ic": 0.054127523846158876,
       "p_value_auc": 0.047619047619047616,
       "p_value_rank_ic": 0.047619047619047616
     },
     "V_volatility_5d": {
-      "val_r2": 0.08556797674089145,
+      "val_r2": 0.09232977681352106,
       "params": {
         "num_leaves": 8,
         "learning_rate": 0.06,
         "min_child_samples": 200
       },
-      "test_r2_model": 0.17041709379715786,
-      "test_r2_naive_current_vol": 0.09057601297245488,
-      "test_spearman_model": 0.4085962790932354,
-      "test_spearman_naive": 0.3229203741392165,
-      "rows_test": 16016,
+      "test_r2_model": 0.16729251218098895,
+      "test_r2_naive_current_vol": 0.0891096426402953,
+      "test_spearman_model": 0.4061192354980619,
+      "test_spearman_naive": 0.3172660856075644,
+      "rows_test": 16074,
       "note": "Volatility is predictable (clustering); a good result here is expected and useful for risk sizing."
     }
   },
-  "seconds": 246.1
+  "seconds": 227.9
 }
